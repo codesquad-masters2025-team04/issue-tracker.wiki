@@ -13,9 +13,14 @@
 ```
 main
 ├── develop
-│   ├── feature/signup
-│   ├── feature/comment
-│   └── ...
+│   ├──develop-BE
+│   |  ├── feature/signup
+│   |  ├── feature/comment
+│   │  └── ...
+│   ├──develop-FE
+│   |  ├── feature/signup
+│   |  ├── feature/comment
+│   │  └── ...
 
 ```
 
